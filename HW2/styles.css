@@ -1,0 +1,81 @@
+body {
+    background: #f4f6f8;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.task-app {
+    width: 400px;
+}
+
+.input-card {
+    background: #fff8a6;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-card input {
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    outline: none;
+}
+
+.input-card button {
+    padding: 10px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.task-list {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task {
+    background: #fff8a6;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+}
+
+.task.pending {
+    background: #fff8a6;
+}
+
+.task.finished {
+    background: #b8f7c5;
+}
+
+.task.expired {
+    background: #f7b8b8;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.task button {
+    align-self: flex-end;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
