@@ -10,6 +10,9 @@ addTaskBtn.addEventListener("click", () => {
     if (!name || !time) {
         alert("Please input some values");
         return;
+    } else if(time < 0) {
+        alert("Please input positive values for time");
+        return;
     }
 
     createTask(name, time);
